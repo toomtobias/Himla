@@ -59,6 +59,7 @@ describe("CurrentWeatherCard", () => {
     vi.setSystemTime(new Date("2026-08-30T10:00:00.000Z"));
     renderCard({ aqi: 35, pm25: null, pm10: null, pollen: [] });
     expect(screen.getByText("Solen går ner om 8 tim")).toBeInTheDocument();
+    expect(screen.getByText("Söndag 30 augusti 12:00")).toBeInTheDocument();
     expect(screen.queryByText(/Soluppgång/)).not.toBeInTheDocument();
     expect(screen.queryByText(/Solnedgång/)).not.toBeInTheDocument();
   });

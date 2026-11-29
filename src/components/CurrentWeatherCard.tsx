@@ -146,9 +146,13 @@ const CurrentWeatherCard = ({
   const sun = getSunNowInfo({ sunrise, sunset, nextSunrise, now: localNow });
   const condition = getWeatherInfo(current.weatherCode).label;
 
-  const weekday = localNow.toLocaleDateString("sv-SE", { weekday: "long" });
+  const dateLabel = localNow.toLocaleDateString("sv-SE", {
+    weekday: "long",
+    day: "numeric",
+    month: "long",
+  });
   const clock = localNow.toLocaleTimeString("sv-SE", { hour: "2-digit", minute: "2-digit" });
-  const when = `${weekday.charAt(0).toUpperCase() + weekday.slice(1)} ${clock}`;
+  const when = `${dateLabel.charAt(0).toUpperCase() + dateLabel.slice(1)} ${clock}`;
 
   const precip = Math.round(current.precipitation * 10) / 10;
   const uv = getUvInfo(current.uvIndex);
