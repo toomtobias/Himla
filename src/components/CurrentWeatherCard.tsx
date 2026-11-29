@@ -163,7 +163,7 @@ const CurrentWeatherCard = ({
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
         <div className="box bg-white p-[18px] flex flex-col justify-between min-h-[220px]">
           <div className="text-sm font-bold uppercase tracking-[0.08em]">{when}</div>
-          <div className="text-[clamp(88px,16vw,180px)] leading-[0.8] font-bold tracking-[-0.07em] my-2">
+          <div className="text-[clamp(72px,13vw,148px)] leading-[0.8] font-bold tracking-[-0.07em] my-2">
             {current.temperature}°
           </div>
           <div className="font-bold uppercase">Känns som {current.feelsLike}°</div>
